@@ -7,6 +7,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+# The confession: one misplaced "1" turned a monthly report into a
+# per-minute one, and the job kept its word 43,200 times a month.
 ENTRY = "Sorry — I put the 1 in the minute field, not the month field. 43,200 runs later, I'm still early for your monthly report."
 
 LIMIT = 140
